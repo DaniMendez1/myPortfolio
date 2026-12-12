@@ -7,7 +7,7 @@ export const Home = () => {
   main.innerHTML = `
     <section class="home">
     <p>Hey, I'm</p>
-    <h1>Peter Parker</h1>
+    <h1>Dani Mendez</h1>
     <p>I'm a software engineer based in Toronto, 
     Canada and also a communication and journalism student. 
     I enjoy creating things that live on the internet, 
