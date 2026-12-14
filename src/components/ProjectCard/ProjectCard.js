@@ -1,5 +1,6 @@
-import "./ProjectCard.css";
+import "./ProjectCard.css";//importamos los estilos del ProjectCard.css
 
+/*creamos y exportamos la funcion ProjectCard para pintar cada tarjeta de proyecto. project es el objeto con todos los datos (imagen, titulo, enlaces, descripcion y tecnologias)*/
 export const ProjectCard = (project) => `
 <div class="project-card">
 <img src=${project.image} alt=${project.title}/>
@@ -20,4 +21,4 @@ export const ProjectCard = (project) => `
 <p class="tech">${project.tech.join(" - ")}</p>
 </div>
 </div>
-`;
+`;//accedemos a cada propiedad de project para rellenar el HTML y usamos .join(" - ") para unir el array de tecnologias separado por guiones
