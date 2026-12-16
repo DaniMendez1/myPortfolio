@@ -28,3 +28,19 @@ Arreglé un error de ruta porque tenía una carpeta en singular en vez de Projec
 
  He maquetado casi todo el about faltaria añadir la foto y reajustar detalles esteticos al gusto
 
+ ## 14/Dic/26
+ Hempezamos a maquetar el home, necesito encontrar ideas, aqui hay: https://www.hostinger.com/es/tutoriales/portafolio-de-programador/
+
+ Maquetar las tarjetas de los proyectos a modo slidebar, ver modos para ir cambiando de tarjetas,pero eso despues
+
+buscar algo para que cuando se te ocurra idea, puedas guardarla rapidamente de alguna manera en algun sitio
+
+ ## 15/Dic/26
+ Casi terminado el home, faltara un 5%, empezamos a maquetar la pagina project, necesito encontrar algun diseño que me guste.
+ He quitado todos los *divider* de toda pagina, dejo el componente por si acaso 
+
+ Mas o menos proyecto terminado.
+ Falta añadir algun componente
+ todas las paginas estan al 95%
+ 
+

@@ -16,6 +16,8 @@ nav {
 nav > ul {
   display: flex;
   gap: 3rem;
+  margin-left: auto;
+  
 }
 
 nav button {
@@ -27,8 +29,9 @@ nav button {
 
 nav a {
   transition: all 0.3s ease-in-out;
+  font-family: 'IBM Plex Mono', monospace;
 }
 
 nav a:hover {
-  color: var(--highlight);
+  color: #a3e635;
 }

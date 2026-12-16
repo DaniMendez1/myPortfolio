@@ -2,7 +2,7 @@ import "./style.css";//importamos los estilos globales de la aplicacion
 import { Navbar, changeTheme } from "./components/Navbar/Navbar";//importamos el componente Navbar y la funcion changeTheme
 import { linkPage } from "./utils/linkPage";//importamos la utilidad linkPage para navegar entre paginas sin recargar
 import { Footer } from "./components/Footer/Footer";//importamos el componente Footer
-import { Home } from "./pages/Home/home";//importamos la pagina Home
+import { Home } from "./pages/Home/Home";//importamos la pagina Home
 import { Projects } from "./pages/Projects/Projects";//importamos la pagina Projects
 import { About } from "./pages/About/About";
 import { Divider } from "./components/Divider/Divider";//importamos el componente Divider
@@ -20,4 +20,4 @@ Home();//cargamos la pagina Home por defecto nada mas entrar a la web
 
 changeTheme();//activamos la funcionalidad del boton para cambiar entre modo claro y oscuro
 
-footer.insertAdjacentHTML("beforebegin", Divider());//insertamos la linea separadora (Divider) justo antes de que empiece el footer
+//footer.insertAdjacentHTML("beforebegin", Divider());//insertamos la linea separadora (Divider) justo antes de que empiece el footer

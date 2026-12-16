@@ -5,7 +5,7 @@
   margin: 0 auto;
   padding: 8rem 1rem;
   row-gap: 4rem;
-  color: #f3f4f6;
+ 
 }
 
 /* --- BLOQUE SUPERIOR (Intro + Avatar) --- */
@@ -17,13 +17,13 @@
   
 }
 
-h1{
+.title1{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 70px
 }
 
 .subtitle{
-    font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-family: 'IBM Plex Mono', monospace;
 }
 
 .avatar {
@@ -45,7 +45,7 @@ h1{
 /* ahora */
  .prf{
     margin: 15px;
-    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-family: 'IBM Plex Mono', monospace;
   font-size: 1rem;
   color: #a3e635;
 }
@@ -55,21 +55,21 @@ h1{
     font-size: 40px;
 }
 .prf2{
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: 'IBM Plex Mono', monospace;
 }
 
 
 
 /* Tarjeta Stack */
 .stack {
-  background-color: #111111;
+  
   border: 3px solid #222222;
   border-radius: 15px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.04);
   }
 
 .stack-title {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-family: 'IBM Plex Mono', monospace;
   font-size: 1rem;
   color: #a3e635;
   margin: 20px;
@@ -86,7 +86,7 @@ h1{
 .stack span {
   display: inline-block;
   width: 10rem;
-    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-family: 'IBM Plex Mono', monospace;
   font-size: 1rem;
   color: #a3e635;
 }
@@ -97,19 +97,19 @@ h1{
 }
 
 .stack ul{
-    margin-top: 40px;
+    margin-top: 30px;
     margin-left: 5%;
 }
 
 .stack li{
-    font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+   font-family: 'IBM Plex Mono', monospace;
     font-size: 14px;
     margin-bottom: 0.5rem;
 }
 
 .ps{
     font-size: 14px;
-    font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-family: 'IBM Plex Mono', monospace;
     padding-top: 20px;
     margin-bottom: 30px;
     text-align: center;

@@ -22,7 +22,6 @@ export const changeText = () => {
 //creamos y exportamos la funcion Navbar para pintar la barra de navegacion en el header
 export const Navbar = () => `
 <nav>
-<h2>Daniel Mendez</h2>
 <ul>
     <li>
         <a href="#" id="homelink">Home</a>

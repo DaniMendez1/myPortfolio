@@ -1,16 +1,10 @@
 .my-btn {
-  background: none;
-  border: 1px solid var(--primary-dark);
   display: flex;
   justify-content: center;
   align-items: center;
-  color: var(--primary-dark);
-  width: 9rem;
+  color: inherit;
   padding: 0.5rem;
   gap: 0.5rem;
-  border-radius: 0.3rem;
-  transition: all 0.5s ease-in-out;
-  background-color: var(--bg-dark);
 }
 
 .my-btn > img {
@@ -20,5 +14,5 @@
 }
 
 .my-btn:hover {
-  background-color: var(--highlight);
+  color: #a3e635;
 }

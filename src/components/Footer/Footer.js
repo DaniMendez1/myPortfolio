@@ -4,13 +4,17 @@ import { Button } from "../Button/Button"; //importamos la funcion button que he
 //creamos y exportamos la funcion footer para pintarla luego en el main
 export const Footer = () => `
 
-<h2>Contact</h2>
+<h2></h2>
 <div>
-${Button("/twitter.png", "Twitter")}
-${Button("/github.png", "GitHub")}
-${Button("/linkedin.png", "LinkedIn")}
-${Button("/telegram.png", "Telegram")}
+
+<a href="https://github.com/DaniMendez1" target="_blank">
+  ${Button("/github.png", "GitHub")}
+</a>
+<a href="https://www.linkedin.com/in/daniel-mendez-perez" target="_blank">
+  ${Button("/linkedin.png", "LinkedIn")}
+</a>
+
 </div>
 `;
 //usamos la funcion button y la reutilizamos con la ruta del icono y el texto a mostrar en el boton. 
-// Cada llamada genera un boton distinto
+// Cada llamada genera un boton distinto 

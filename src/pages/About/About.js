@@ -9,7 +9,7 @@ export const About = () => {
     <section class="About">
       <div class="about-top">
         <div>
-          <h1 class="title">Haciendo cosas para internet.</h1>
+          <h1 class="title1">Haciendo cosas para internet.</h1>
           <p class="subtitle">Aprendo desarrollo web haciendo cosas (y deshaciendo otras). Este es mi primer portfolio: un sitio para compartir lo que voy construyendo</p>
         </div>
         <img class="avatar" src="./avatar.webp" alt="Avatar">
